@@ -110,7 +110,7 @@ For the Swords, you have to hold the item in your hand while running that comman
 
 300 Money (command needs EssentialsX): `/qa edit TheVirus rewards add ConsoleCommand eco give {PLAYER} 300`
 
-**NOTE: ** Since version 1.4.6 you can also use `/qa edit TheVirus rewards add Money 300`
+**NOTE:** Since version 1.4.6 you can also use `/qa edit TheVirus rewards add Money 300`
 
 Done!
 
