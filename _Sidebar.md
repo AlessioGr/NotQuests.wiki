@@ -5,3 +5,5 @@
 ## Objectives
 * [Objectives Overview](https://github.com/AlessioGr/NotQuests/wiki/Objectives)
 * TriggerCommand Objective
+## Requirements
+* [Requirements Overview](https://github.com/AlessioGr/NotQuests/wiki/Requirements)
