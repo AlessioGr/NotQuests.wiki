@@ -5,7 +5,7 @@ To create your first quest type: `/qa create <Quest Name>`
 ## Editing your Quests
 After creating the Quest, you need to edit them in order to add functionality. You can add Objectives, Rewards, Requirements and so-called Triggers.
 
-First, type `/qa edit <Quest Name>`. Replace <Quest Name> with the name of the Quest you would like to edit.
+First, type `/qa edit <Quest Name>`. Replace `<Quest Name>` with the name of the Quest you would like to edit.
 
 Now, this command is not done yet - but just run it anyways. It will show you all the available options of what you can edit :)
 
