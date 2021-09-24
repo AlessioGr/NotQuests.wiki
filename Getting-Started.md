@@ -49,6 +49,8 @@ And a name:
 
 `/qa edit TheVirus objectives edit 1 displayName set Stinky Street`
 
+### Second Objective
+
 Onto our next objective! The street is clear! The player should now kill all the infected villagers:
 
 `/qa edit TheVirus objectives add KillMobs ZOMBIE_VILLAGER 15`
@@ -58,3 +60,25 @@ After 15 kills of Zombie Villagers, that objective will be completed! Now let's 
 `/qa edit TheVirus objectives edit 2 description set You can see the infected villagers in front of you! Murder them all to stop the virus from spreading!`
 
 `/qa edit TheVirus objectives edit 2 displayName set Zombies ahead!`
+
+### Objective Dependencies
+
+After accepting this Quest, you will see this:
+![](https://i.imgur.com/C75thhM.png)
+
+As you see, both objectives are visible. You can also complete them in no particular order.
+
+However, we want the second Objective, "Zombies ahead!" to only be visible and complete-able after the first Objective is completed.
+
+To accomplish that, we need to make the second objective depend on the first one:
+
+`/qa edit TheVirus objectives edit 2 dependencies add 1`
+
+Done! If we take the Quest now, the second objective is hidden:
+
+![](https://i.imgur.com/c0KZ2QR.png)
+
+
+## Step 4: Triggers
+
+With Triggers, we can add some action to the Quest!
