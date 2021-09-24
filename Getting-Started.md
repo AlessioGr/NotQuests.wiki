@@ -89,15 +89,15 @@ Let's make NotQuests spawn some Zombie Villagers for him once he reaches the sec
 
 First, we need to create the action which spawns the zombie villagers. Actions can be created outside of Quests and re-used for every quest. It's basically a console command which runs. Let's make one:
 
-`/qa actions add Spawn10ZombieVillagers spawnmob zombievillager 15 {PLAYER}`
+`/qa actions add Spawn15ZombieVillagers spawnmob zombievillager 15 {PLAYER}`
 
-This action uses the /spawnmob command from the plugin EssentialsX. You need to have EssentialsX installed for it to work. EssentialsX limits the maximum amount of spawnmobs per-command to 10. You can increase it in their config.
+This action uses the /spawnmob command from the plugin EssentialsX. You need to have EssentialsX installed for it to work. EssentialsX limits the maximum amount of spawnmobs per-command to 15. You can increase it in their config.
 
 Now, let's add the trigger with this action to our Quest:
 
-`/qa edit TheVirus triggers add Spawn10ZombieVillagers BEGIN O2 ALL`
+`/qa edit TheVirus triggers add Spawn15ZombieVillagers BEGIN O2 ALL`
 
-This runs the action "Spawn10ZombieVillagers" once we BEGIN O2 (objective 2) in ALL worlds (not limited to and world). Feel free to test it out — it will work ;)
+This runs the action "Spawn15ZombieVillagers" once we BEGIN O2 (objective 2) in ALL worlds (not limited to and world). Feel free to test it out — it will work ;)
 
 ## Step 5: Rewards
 Your players will murder you if they waste their time on this super hard Quest without receiving any rewards. So let's add some:
