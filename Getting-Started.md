@@ -112,6 +112,25 @@ For the Swords, you have to hold the item in your hand while running that comman
 
 Done!
 
-## Step 6: Taking the Quest
+## Step 6: More Quest Settings
+
+We don't want the player to take this Quest over and over and over and over again after they completed it. Let's limit that.
+
+First, let's make it, so they can only accept it once every 20 hours:
+
+`/qa edit TheVirus acceptCooldown 1200`
+
+1200 minutes = 20 hours. Now, let's give it a hard limit of 10 Quest completions. After 10 completions, the player cannot accept the Quest anymore, no matter how long they wait:
+
+`/qa edit TheVirus maxAccepts 10`
+
+At last, let's set _takeEnabled_ to _No_:
+
+`/qa edit TheVirus takeEnabled No`
+
+This will make it, so the player cannot take the Quest using the **/q take TheVirus** command. Instead, they have to take it by either right-clicking a Quest Giver NPC or a Quest Giver armor stand. More regarding that in the next section:
+
+
+## Step 7: Taking the Quest
 
 Use `/q take TheVirus` to take the Quest! You can also bind it to either Citizens NPCs or Armor stands using `/qa edit TheVirus npcs add [NPC ID] yes` or `/qa edit TheVirus armorstands add yes`
