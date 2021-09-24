@@ -136,5 +136,5 @@ This will make it, so the player cannot take the Quest using the **/q take TheVi
 Use `/q take TheVirus` to take the Quest! You can also bind it to either Citizens NPCs or Armor stands using `/qa edit TheVirus npcs add [NPC ID] yes` or `/qa edit TheVirus armorstands add yes`
 
 
-You can download the finished Quest here: https://github.com/AlessioGr/NotQuests/tree/main/Demo%20Quests/Deadly%20Virus
+You can download the finished Quest here: https://github.com/AlessioGr/NotQuests/blob/main/Demo%20Quests/Deadly%20Virus/quests.yml
 (The quest is saved in the quests.yml file)
