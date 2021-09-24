@@ -1,0 +1,1 @@
+Objectives are tasks the player has to complete in order to finish the Quest.
