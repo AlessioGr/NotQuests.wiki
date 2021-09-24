@@ -4,7 +4,7 @@
 * [Placeholders](https://github.com/AlessioGr/NotQuests/wiki/Placeholders)
 ## Objectives
 * [Objectives Overview](https://github.com/AlessioGr/NotQuests/wiki/Objectives)
-* [TriggerCommand Objective](https://github.com/AlessioGr/NotQuests/wiki/TriggerCommand-Objec)
+* [TriggerCommand Objective](https://github.com/AlessioGr/NotQuests/wiki/TriggerCommand-Objective)
 ## Requirements
 * [Requirements Overview](https://github.com/AlessioGr/NotQuests/wiki/Requirements)
 ## Triggers
