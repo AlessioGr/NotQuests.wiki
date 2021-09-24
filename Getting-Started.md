@@ -111,3 +111,7 @@ For the Swords, you have to hold the item in your hand while running that comman
 300 Money (command needs EssentialsX): `/qa edit TheVirus rewards add ConsoleCommand eco give {PLAYER} 300`
 
 Done!
+
+## Step 6: Taking the Quest
+
+Use /q take TheVirus to take the Quest! You can also bind it to either Citizens NPCs or Armor stands using `/qa edit TheVirus npcs add` or `/qa edit TheVirus armorstands add`
