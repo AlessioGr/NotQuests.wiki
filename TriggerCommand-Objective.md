@@ -16,4 +16,4 @@ Example on how to add a trigger command to fictional quest named “1”:
 For that, the trigger command would be "/qa triggerObjective playervoted NoeX" - NoeX being my username.
 
 In our vote example, if you put that command as a vote reward and the player votes, it would complete the objective. [​IMG]
-![](blob:https://imgur.com/66074a6c-df81-46e1-a4be-8e4f5a6851ea)
+![](https://i.imgur.com/NOUSIl0.png)
