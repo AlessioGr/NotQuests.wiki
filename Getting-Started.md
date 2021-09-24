@@ -82,3 +82,19 @@ Done! If we take the Quest now, the second objective is hidden:
 ## Step 4: Triggers
 
 With Triggers, we can add some action to the Quest!
+
+When the user reaches the second objective and has to kill the Zombie Villagers, he will notice one thing: There are no Zombie Villagers to kill. Why would they?
+
+Let's make NotQuests spawn some Zombie Villagers for him once he reaches the second objective.
+
+First, we need to create the action which spawns the zombie villagers. Actions can be created outside of Quests and re-used for every quest. It's basically a console command which runs. Let's make one:
+
+`/qa actions add Spawn10ZombieVillagers spawnmob zombievillager 10 {PLAYER}`
+
+This action uses the /spawnmob command from the plugin EssentialsX. You need to have EssentialsX installed for it to work.
+
+Now, let's add the trigger with this action to our Quest:
+
+`/qa edit TheVirus triggers add Spawn10ZombieVillagers BEGIN O2 ALL`
+
+This runs the action "Spawn10ZombieVillagers" once we BEGIN O2 (objective 2) in ALL worlds (not limited to and world). Feel free to test it out - it will work ;)
