@@ -114,4 +114,4 @@ Done!
 
 ## Step 6: Taking the Quest
 
-Use /q take TheVirus to take the Quest! You can also bind it to either Citizens NPCs or Armor stands using `/qa edit TheVirus npcs add` or `/qa edit TheVirus armorstands add`
+Use `/q take TheVirus` to take the Quest! You can also bind it to either Citizens NPCs or Armor stands using `/qa edit TheVirus npcs add` or `/qa edit TheVirus armorstands add`
