@@ -13,6 +13,7 @@ This is also very useful if you want to make special quests integrated with the 
 
 Example on how to add a trigger command to fictional quest named “1”:
 ![](https://i.imgur.com/MAioIq8.png)
+
 For that, the trigger command would be "/qa triggerObjective playervoted NoeX" - NoeX being my username.
 
 In our vote example, if you put that command as a vote reward and the player votes, it would complete the objective. [​IMG]
