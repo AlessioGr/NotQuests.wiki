@@ -6,14 +6,14 @@ A trigger also has more advanced options where you can create more rules as to w
 
 For example, a trigger which only activates when the player dies only when the player has objective 3 of that quest active and is in the world "world_the_nether". Actions can be created and re-used outside of Quests.
 
-Practical Example:
+### Practical Example:
 Let's create an action which fails the quest:
-/qa actions add failQuest qa failQuest {PLAYER} {QUEST}
+`/qa actions add failQuest qa failQuest {PLAYER} {QUEST}`
 
-{PLAYER} and {QUEST} are internal placeholders. You can view all internal placeholders using /qa listPlaceholders.
+{PLAYER} and {QUEST} are internal placeholders. You can view all internal placeholders using `/qa listPlaceholders`.
 
 Then let's create a trigger in the fictional Quest "1" and bind it to our action:
-/qa edit 1 triggers add failQuest DEATH Quest ALL 1
+`/qa edit 1 triggers add failQuest DEATH Quest ALL 1`
 
 Basically, what happens now, is that when you have the Quest active and you die, the Quest will fail for you.
 "failQuest" here is the name of the action. "DEATH" is the TriggerType".
