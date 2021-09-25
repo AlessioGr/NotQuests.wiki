@@ -25,4 +25,3 @@ But in a Quest with 2 Objectives you could set it so Objective 2 depends on Obje
 
 The next argument, "ALL" is the world it should apply to. If I set that to "world_nether" I would need to die in the nether for the trigger to activate.
 The last argument is simply the amount of deaths until it activates.
-***
