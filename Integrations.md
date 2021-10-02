@@ -1,6 +1,6 @@
 ## BetonQuest integration
 
-### Events you can use in BetonQuests:
+### Events you can use in BetonQuest:
 
 _notquests_triggerobjective triggername_
 
@@ -39,7 +39,7 @@ _notquests_questpoints action(set/add/remove) amount_   (optional: -silent)
 ***
 
 
-### Conditions you can use in BetonQuests:
+### Conditions you can use in BetonQuest:
 _notquests_requirement requirementtype string int_
 
 **Can do basically everything which NotQuests requirements can do. string and int is dependant on the requirement. Example: _notquests_requirement OtherQuest otherquestname 1_**
