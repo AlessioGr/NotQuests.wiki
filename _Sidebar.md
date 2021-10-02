@@ -9,3 +9,5 @@
 * [Requirements Overview](https://github.com/AlessioGr/NotQuests/wiki/Requirements)
 ## Triggers
 * [Triggers Overview](https://github.com/AlessioGr/NotQuests/wiki/Triggers)
+##More
+* [Integrations](https://github.com/AlessioGr/NotQuests/wiki/Integrations)
