@@ -1,6 +1,6 @@
 ## BetonQuest integration
 
-You can use the following Events and Conditions inside of BetonQuest. Only [BetonQuest 2.x and higher](https://betonquest.org/) is supported. I won't add BetonQuest 1.x support
+You can use the following Events and Conditions inside of BetonQuest. Only [BetonQuest 2.x and higher](https://betonquest.org/) is supported. I won't add BetonQuest 1.x support. You need minimum NotQuests version 1.5.3 to be able to use all the events and conditions.
 
 ### Events you can use in BetonQuest:
 
