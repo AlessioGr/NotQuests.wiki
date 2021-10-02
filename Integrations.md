@@ -1,5 +1,7 @@
 ## BetonQuest integration
 
+You can use the following Events and Conditions inside of BetonQuest. Only BetonQuest 2.x and higher is supported. I won't bother adding BetonQuest 1.x support
+
 ### Events you can use in BetonQuest:
 
 _notquests_triggerobjective triggername_
