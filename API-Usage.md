@@ -5,4 +5,7 @@ There's a nice tutorial here: https://jitpack.io/#AlessioGr/NotQuests/v1.5.7
 Make sure to replace "Tag" with the latest version.
 
 ## Using the API
-Access the instance with `NotQuests.getInstance()` and do whatever you want with it 😄 
+
+First, add NotQuests as depend: or softdepend:.
+
+Then, access the instance with `NotQuests.getInstance()` and do whatever you want with it 😄 
