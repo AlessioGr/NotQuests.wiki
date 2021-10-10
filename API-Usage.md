@@ -2,6 +2,8 @@
 
 There's a nice tutorial here: https://jitpack.io/#AlessioGr/NotQuests/v1.5.8
 
+If Jitpack doesn't work, simply add the plugin jar manually to your project.
+
 
 ## Using the API
 
