@@ -1,6 +1,6 @@
 ## Adding the API to your project
 
-There's a nice tutorial here: https://jitpack.io/#AlessioGr/NotQuests/v1.5.8
+There's a nice tutorial here: https://jitpack.io/#AlessioGr/NotQuests/-SNAPSHOT
 
 If Jitpack doesn't work, simply add the plugin jar manually to your project.
 
