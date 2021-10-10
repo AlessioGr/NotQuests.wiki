@@ -6,6 +6,6 @@ Make sure to replace "Tag" with the latest version.
 
 ## Using the API
 
-First, add NotQuests as depend: or softdepend:.
+First, add NotQuests as `depend:` or `softdepend:` into you plugin.yml.
 
 Then, access the instance with `NotQuests.getInstance()` and do whatever you want with it 😄 
