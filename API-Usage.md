@@ -11,7 +11,7 @@ Then, access the instance with `NotQuests.getInstance()` and do whatever you wan
 
 ## Registering your own Objectives
 
-You can easily add your own Objectives to NotQuests (either directly or via the API) with, for example, NotQuests.getInstance().getObjectiveManager().registerObjective("jumpobjective", JumpObjective.class);
+You can easily add your own Objectives to NotQuests (either directly or via the API) with, for example, `NotQuests.getInstance().getObjectiveManager().registerObjective("jumpobjective", JumpObjective.class);`
 
 with JumpObjective extending "Objective" and being similar to all the other objective classes. Just copy the structure.
 
