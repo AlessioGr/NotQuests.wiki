@@ -1,5 +1,7 @@
 Welcome to the NotQuests wiki! **Navigate on the sidebar to your right where you would like to go.**
 
+If you're new, read the [Getting Started Guide](https://github.com/AlessioGr/NotQuests/wiki/Getting-Started).
+
 
 ## Important Links
 
