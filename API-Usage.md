@@ -2,6 +2,23 @@
 
 There's a nice tutorial here: https://jitpack.io/#AlessioGr/NotQuests/-SNAPSHOT
 
+**Example:**
+Add this to your build.gradle:
+
+```groovy
+	allprojects {
+		repositories {
+			maven { url 'https://jitpack.io' }
+		}
+	}
+
+	dependencies {
+	        implementation 'com.github.AlessioGr:NotQuests:VERSION'
+	}
+```
+
+Replace `VERSION` with the version you want to use. For example `v1.6.7`
+
 If Jitpack doesn't work, simply add the plugin jar manually to your project.
 
 
