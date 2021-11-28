@@ -16,6 +16,8 @@ Actions can be created and re-used outside of Quests. So basically, you create t
 
 Currently, the only type of actions is a console command. More will be added in the future.
 
+***
+
 ## Practical Example:
 Let's create an action which fails the quest:
 `/qa actions add failQuest qa failQuest {PLAYER} {QUEST}`
