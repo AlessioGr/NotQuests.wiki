@@ -13,6 +13,7 @@ Objectives are tasks the player has to complete in order to finish the Quest. Th
 * [TriggerCommand](https://github.com/AlessioGr/NotQuests/wiki/TriggerCommand-Objective)
 * RunCommand
 * Interact (Right- or left-click block (or both))
+* Jump
 * ReachLocation (WorldEdit needed)
 * KillEliteMobs (EliteMobs needed)
 * SlimefunResearch (Slimefun needed)
