@@ -17,3 +17,4 @@ Objectives are tasks the player has to complete in order to finish the Quest. Th
 * ReachLocation (WorldEdit needed)
 * KillEliteMobs (EliteMobs needed)
 * SlimefunResearch (Slimefun needed)
+* UltimateClansClanLevel (UltimateClans needed)
