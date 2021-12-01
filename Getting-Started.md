@@ -29,17 +29,17 @@ Next, we want to add a description to the Quest, which will be displayed in mult
 ## Step 2: Requirements
 Without any requirements, every single player will be able to accept your Quest. However, that Quest we're gonna make will be quite tricky! Let's require the player to have at least 10 Quest Points until they can accept the Quest:
 
-`/qa edit TheVirus requirements add QuestPoints 10 No`
+`/qa edit TheVirus requirements add QuestPoints 10`
 
-Quest Points can be earned by completing Quests, or they can be given out manually. The "No" at the end of this command means that the Quest Points won't be deducted from the Players balance once they accept it.
+Quest Points can be earned by completing Quests, or they can be given out manually. If we don't specify "--deductQuestPoints" at the end of this command means that the Quest Points won't be deducted from the Players balance once they accept it.
 
 
 ## Step 3: Objectives
 Let's add our first objective! First, the player has to free up the road from all the shit the infected Zombies made:
 
-`/qa edit TheVirus objectives add BreakBlocks DIRT 64 Yes`
+`/qa edit TheVirus objectives add BreakBlocks DIRT 64`
 
-This objective will be completed once the player breaks 64 dirt. The "Yes" at the end makes it so progress is deducted when the player places dirt. Otherwise, they could cheat.
+This objective will be completed once the player breaks 64 dirt.
 
 Now, let's add a description for that objective:
 
