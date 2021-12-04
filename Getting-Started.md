@@ -95,7 +95,7 @@ This action uses the /spawnmob command from the plugin EssentialsX. You need to 
 
 Now, let's add the trigger with this action to our Quest:
 
-`/qa edit TheVirus triggers add Spawn15ZombieVillagers BEGIN O2 ALL`
+`/qa edit TheVirus triggers add Spawn15ZombieVillagers BEGIN --applyon O2 --world_name ALL`
 
 This runs the action "Spawn15ZombieVillagers" once we BEGIN O2 (objective 2) in ALL worlds (not limited to and world). Feel free to test it out — it will work ;)
 
@@ -135,7 +135,7 @@ This will make it, so the player cannot take the Quest using the **/q take TheVi
 
 ## Step 7: Taking the Quest
 
-Use `/q take TheVirus` to take the Quest! You can also bind it to either Citizens NPCs or Armor stands using `/qa edit TheVirus npcs add [NPC ID] yes` or `/qa edit TheVirus armorstands add yes`
+Use `/q take TheVirus` to take the Quest! You can also bind it to either Citizens NPCs or Armor stands using `/qa edit TheVirus npcs add [NPC ID]` or `/qa edit TheVirus armorstands add`
 
 
 You can download the finished Quest here: https://github.com/AlessioGr/NotQuests/blob/main/Demo%20Quests/Deadly%20Virus/quests.yml
