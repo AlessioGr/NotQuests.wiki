@@ -10,7 +10,7 @@ After creating the Quest, you need to edit them in order to add functionality. Y
 
 First, type `/qa edit <Quest Name>`. Replace `<Quest Name>` with the name of the Quest you would like to edit.
 
-Now, this command is not done yet - but just run it anyways. It will show you all the available options of what you can edit :)
+Now, this command is not done yet - but just run it anyways. It will show you all the available options of what you can edit 😊
 
 
 
