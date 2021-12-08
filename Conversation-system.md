@@ -22,7 +22,7 @@ In-game, you can already “start” the conversation by using `/qa conversation
 
 Try to understand the conversation file and how it works by comparing it with the result in-game. Make some changes and see what happens in-game. Note that after each change, you have to re-load it in-game by using `/qa reload conversations`.
 
-I know that "Learn it yourself" approach isn't that easy - I'm still preparing a proper guide which explains everything for you.
+I know that "Learn it yourself" approach isn't that easy - I'm still preparing a proper guide which explains everything for you. The following "Features & Explanation" should help as well.
 
 ## Features & Explanation
 
