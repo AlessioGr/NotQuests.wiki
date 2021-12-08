@@ -1,3 +1,5 @@
+> Showcase: https://www.youtube.com/watch?v=iPwcf277K8k (it has improved since I made that video).
+
 NotQuests has a very extensive and flexible conversation system integrated. With it, you can create and add remarkable conversations to both Citizens NPCs or Armor Stands (or basically anything else via commands).
 
 The learning curve for creating conversations is steeper compared to learning other features NotQuests offers. That's mainly because the majority of the conversation cannot be created using commands (I'll add that in the future).
