@@ -14,7 +14,7 @@ Of course, you can create the conversation file yourself by going to the `plugin
 
 ### Editing our first conversation
 
-Head to the plugins/NotQuests/conversations folder and open the respective `[name].yml` file which the _create command_ should have created for you.
+Head to the `plugins/NotQuests/conversations` folder and open the respective `[name].yml` file which the _create command_ should have created for you.
 
 Since you used the --demo flag, it should be filled with a demo conversation.
 
