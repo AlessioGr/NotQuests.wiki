@@ -10,5 +10,6 @@
 ## Triggers
 * [Triggers Overview](https://github.com/AlessioGr/NotQuests/wiki/Triggers)
 ## More
+* [Conversation System](https://github.com/AlessioGr/NotQuests/wiki/Conversation-system)
 * [Integrations](https://github.com/AlessioGr/NotQuests/wiki/Integrations)
 * [API Usage](https://github.com/AlessioGr/NotQuests/wiki/API-Usage)
