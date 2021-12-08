@@ -18,3 +18,4 @@ Objectives are tasks the player has to complete in order to finish the Quest. Th
 * KillEliteMobs (EliteMobs needed)
 * SlimefunResearch (Slimefun needed)
 * UltimateClansClanLevel (UltimateClans needed)
+* SmeltItems
