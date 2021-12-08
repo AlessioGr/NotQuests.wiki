@@ -39,7 +39,7 @@ Let's add our first objective! First, the player has to free up the road from al
 
 `/qa edit TheVirus objectives add BreakBlocks DIRT 64`
 
-This objective will be completed once the player breaks 64 dirt.
+This objective will be completed once the player breaks 64 dirt 👍
 
 Now, let's add a description for that objective:
 
