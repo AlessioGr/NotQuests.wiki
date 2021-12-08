@@ -4,16 +4,6 @@ The learning curve for creating conversations is steeper compared to learning ot
 
 That means that you will have to edit conversation files to create your conversation. Each conversation = one `.yml` file. But don't worry! There are some commands to assist you.
 
-## Features & Explanation
-
-* Each conversation can have multiple Speakers. Each speaker has multiple conversation lines.
-* The system jumps from conversation line to conversation line (by using the `next:` attribute). If there is no `next:` attribute, the conversation will end.
-* There can be unlimited branches in your conversation - for example, you can link to multiple Player conversation lines in a `next:`. That will make it, so the player can choose different “answers” and depending on their answer, they will get a different reply (/ branch)
-* Each conversation line can have an action which executes once that line is reached (sent to the player). These actions are identical to the actions used in triggers (saved in the `plugins/NotQuests/actions.yml`)
-* Each Speaker can have a different color
-* Old chat messages can be restored via our packet magic system (see last section)
-* You can bind a conversation to an NPC ID (by specifying it in the file) or to an armor stand (there is a command for that in-game)
-
 ## Creating our first conversation
 
 Of course, you can create the conversation file yourself by going to the `plugins/NotQuests/conversations` folder - but I added a helpful command which creates the initial template for you:
@@ -33,6 +23,17 @@ In-game, you can already “start” the conversation by using `/qa conversation
 Try to understand the conversation file and how it works by comparing it with the result in-game. Make some changes and see what happens in-game. Note that after each change, you have to re-load it in-game by using `/qa reload conversations`.
 
 I know that "Learn it yourself" approach isn't that easy - I'm still preparing a proper guide which explains everything for you.
+
+## Features & Explanation
+
+* Each conversation can have multiple Speakers. Each speaker has multiple conversation lines.
+* The system jumps from conversation line to conversation line (by using the `next:` attribute). If there is no `next:` attribute, the conversation will end.
+* There can be unlimited branches in your conversation - for example, you can link to multiple Player conversation lines in a `next:`. That will make it, so the player can choose different “answers” and depending on their answer, they will get a different reply (/ branch)
+* Each conversation line can have an action which executes once that line is reached (sent to the player). These actions are identical to the actions used in triggers (saved in the `plugins/NotQuests/actions.yml`)
+* Each Speaker can have a different color
+* Old chat messages can be restored via our packet magic system (see last section)
+* You can bind a conversation to an NPC ID (by specifying it in the file) or to an armor stand (there is a command for that in-game)
+
 
 ## Fancy conversations with chat packets
 
