@@ -20,7 +20,7 @@ Head to the `plugins/NotQuests/conversations` folder and open the respective `[n
 
 Since you used the --demo flag, it should be filled with a demo conversation.
 
-In-game, you can already “start” the conversation by using `/qa conversations start/play [name]`. Now it's up to you:
+In-game, you can already “start” the conversation by using `/qa conversations start [name]`. Now it's up to you:
 
 Try to understand the conversation file and how it works by comparing it with the result in-game. Make some changes and see what happens in-game. Note that after each change, you have to re-load it in-game by using `/qa reload conversations`.
 
@@ -36,6 +36,10 @@ I know that "Learn it yourself" approach isn't that easy - I'm still preparing a
 * Old chat messages can be restored via our packet magic system (see last section)
 * You can bind a conversation to an NPC ID (by specifying it in the file) or to an armor stand (there is a command for that in-game)
 
+## Further helpful tips
+
+* You can use the `/qa conversations analyze` command to see how the game parses your conversation file and to check if everything is correct.
+* After making changes to a conversation file and reloading it, please check your console for any errors or warnings. If you made a mistake, it will tell you right there!
 
 ## Fancy conversations with chat packets
 
