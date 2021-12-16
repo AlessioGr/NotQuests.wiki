@@ -1,3 +1,5 @@
+_Note: This guide was designed with at least version 3 of NotQuests in mind._
+
 After installing the plugin, get started by making your first Quest. There are 2 types of commands: `/q` for the Quest user commands and `/qa` for the admin commands, which we will use to create the quest!
 
 To create your first quest type: `/qa create <Quest Name>`
@@ -70,9 +72,9 @@ As you see, both objectives are visible. You can also complete them in no partic
 
 However, we want the second Objective, "Zombies ahead!" to only be visible and complete-able after the first Objective is completed.
 
-To accomplish that, we need to make the second objective depend on the first one:
+To accomplish that, we need to add a condition to the second objective which makes it so the player needs to complete objective 1 first:
 
-`/qa edit TheVirus objectives edit 2 dependencies add 1`
+`/qa edit TheVirus objectives edit 2 conditions add CompleteObjective 1`
 
 Done! If we take the Quest now, the second objective is hidden:
 
@@ -89,7 +91,7 @@ Let's make NotQuests spawn some Zombie Villagers for him once he reaches the sec
 
 First, we need to create the action which spawns the zombie villagers. Actions can be created outside of Quests and re-used for every quest. It's basically a console command which runs. Let's make one:
 
-`/qa actions add Spawn15ZombieVillagers spawnmob zombievillager 15 {PLAYER}`
+`/qa actions add Spawn15ZombieVillagers ConsoleCommand spawnmob zombievillager 15 {PLAYER}`
 
 This action uses the /spawnmob command from the plugin EssentialsX. You need to have EssentialsX installed for it to work. EssentialsX limits the maximum amount of spawnmobs per-command to 15. You can increase it in their config.
 
@@ -102,9 +104,9 @@ This runs the action "Spawn15ZombieVillagers" once we BEGIN O2 (objective 2) in 
 ## Step 5: Rewards
 Your players will murder you if they waste their time on this super hard Quest without receiving any rewards. So let's add some:
 
-+2 Quest Points: `/qa edit TheVirus rewards add QuestPoints 2`
++2 Quest Points: `/qa edit TheVirus rewards add GiveQuestPoints 2`
 
-2 Swords: `/qa edit TheVirus rewards add Item hand 2 `
+2 Swords: `/qa edit TheVirus rewards add GiveItem hand 2 `
 
 For the Swords, you have to hold the item in your hand while running that command. Otherwise, you can also run `/qa edit TheVirus rewards add Item WOODEN_SWORD 2`
 
