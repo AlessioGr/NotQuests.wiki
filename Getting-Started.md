@@ -34,7 +34,7 @@ Without any requirements, every single player will be able to accept your Quest.
 
 `/qa edit TheVirus requirements add QuestPoints 10`
 
-Quest Points can be earned by completing Quests, or they can be given out manually. If we don't specify "--deductQuestPoints" at the end of this command means that the Quest Points won't be deducted from the Players balance once they accept it.
+Quest Points can be earned by completing Quests, or they can be given out manually. Not adding "--deductQuestPoints" at the end of this command means that the Quest Points won't be deducted from the Player's balance once they accept it.
 
 
 ## Step 3: Objectives
@@ -58,7 +58,7 @@ Onto our next objective! The street is clear! The player should now kill all the
 
 `/qa edit TheVirus objectives add KillMobs ZOMBIE_VILLAGER 15`
 
-After 15 kills of Zombie Villagers, that objective will be completed! Now let's add a description and a name:
+After 15 kills of Zombie Villagers, that objective will be completed! Now let's add an objective description and name:
 
 `/qa edit TheVirus objectives edit 2 description set You can see the infected villagers in front of you! Murder them all to stop the virus from spreading!`
 
@@ -90,17 +90,17 @@ When the user reaches the second objective and has to kill the Zombie Villagers,
 
 Let's make NotQuests spawn some Zombie Villagers for him once he reaches the second objective.
 
-First, we need to create the action which spawns the zombie villagers. Actions can be created outside of Quests and re-used for every quest. It's basically a console command which runs. Let's make one:
+First, we need to create the action which spawns the zombie villagers. Actions can be created outside of Quests and re-used for every quest. Let's make a ConsoleCommand Action which will run a command on the server console:
 
 `/qa actions add Spawn15ZombieVillagers ConsoleCommand spawnmob zombievillager 15 {PLAYER}`
 
-This action uses the /spawnmob command from the plugin EssentialsX. You need to have EssentialsX installed for it to work. EssentialsX limits the maximum amount of spawnmobs per-command to 15. You can increase it in their config.
+This action uses the /spawnmob command from the plugin EssentialsX. You need to have EssentialsX installed for it to work. EssentialsX limits the maximum amount of spawnmobs per-command to 15. You can increase it in their config. Of course, you can use any command from any plugin there. The EssentialsX /spawnmob command just does what we need it to do – spawn a mob 😄
 
 Now, let's add the trigger with this action to our Quest:
 
 `/qa edit TheVirus triggers add Spawn15ZombieVillagers BEGIN --applyon O2 --world_name ALL`
 
-This runs the action "Spawn15ZombieVillagers" once we BEGIN O2 (objective 2) in ALL worlds (not limited to and world). Feel free to test it out — it will work ;)
+This runs the action "Spawn15ZombieVillagers" once we BEGIN O2 (objective 2) in ALL worlds (not limited to any world). Feel free to test it out — it will work 👍
 
 ## Step 5: Rewards
 Your players will murder you if they waste their time on this super hard Quest without receiving any rewards. So let's add some:
@@ -109,11 +109,9 @@ Your players will murder you if they waste their time on this super hard Quest w
 
 2 Swords: `/qa edit TheVirus rewards add GiveItem hand 2 `
 
-For the Swords, you have to hold the item in your hand while running that command. Otherwise, you can also run `/qa edit TheVirus rewards add Item WOODEN_SWORD 2`
+For the Swords reward, you have to hold the item in your hand while running that command. Otherwise, you can also run `/qa edit TheVirus rewards add Item WOODEN_SWORD 2`
 
-300 Money (command needs EssentialsX): `/qa edit TheVirus rewards add ConsoleCommand eco give {PLAYER} 300`
-
-**NOTE:** Since version 1.4.6 you can also use `/qa edit TheVirus rewards add Money 300`
+300 Money (command needs EssentialsX): `/qa edit TheVirus rewards add GiveMoney 300`
 
 Done!
 
@@ -142,4 +140,4 @@ Use `/q take TheVirus` to take the Quest! You can also bind it to either Citizen
 
 
 You can download the finished Quest here: https://github.com/AlessioGr/NotQuests/blob/main/Demo%20Quests/Deadly%20Virus/quests.yml
-(The quest is saved in the quests.yml file)
+(The quest is saved in the quests.yml file) (Note: that quests.yml was made for v2 and is old and not updated yet. Better try to make the Quest yourself via commands!)
