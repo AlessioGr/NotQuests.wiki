@@ -111,7 +111,7 @@ Your players will murder you if they waste their time on this super hard Quest w
 
 For the Swords reward, you have to hold the item in your hand while running that command. Otherwise, you can also run `/qa edit TheVirus rewards add Item WOODEN_SWORD 2`
 
-300 Money (command needs EssentialsX): `/qa edit TheVirus rewards add GiveMoney 300`
++300 Money (if you have Vault installed): `/qa edit TheVirus rewards add GiveMoney 300`
 
 Done!
 
