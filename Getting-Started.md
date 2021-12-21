@@ -22,7 +22,8 @@ Now, this command is not done yet - but just run it anyways. It will show you al
 Let's create an example Quest together. We'll name it _TheVirus_. First, create the Quest by typing `/qa create TheVirus`.
 
 ## Step 1: Quest Description & Display Name
-Now, the initial Quest Name cannot have any spaces. However, we can give it a display name which can have spaces - and that's the name the player will actually see!
+Now, the initial Quest Name cannot have any spaces. It's just an identifier for the Quest.
+However, we can give it a display name which can have spaces - and that's the name the player will actually see!
 `/qa edit TheVirus displayName A Deadly Virus`
 
 Next, we want to add a description to the Quest, which will be displayed in multiple places, for example if the player tries to preview or take the Quest:
