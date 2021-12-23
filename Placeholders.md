@@ -18,6 +18,10 @@ These are all the Player Placeholders you can use (PlaceholderAPI required):
 
 `%notquests_player_active_quests_list_vertical%`
 
+`%notquests_player_completed_quests_amount%`
+
+`%notquests_player_active_quests_amount%`
+
 ***
 
 If applicable, you will need to replace `QUESTNAME` with the **_name of the quest_** and `OBJECTIVEID` with the **_ID of the objective_** (visible in `/qa edit questname objectives list`).
