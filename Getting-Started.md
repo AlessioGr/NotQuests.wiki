@@ -77,7 +77,7 @@ However, we want the second Objective, "Zombies ahead!" to only be visible and c
 
 To accomplish that, we need to add a condition to the second objective which makes it so the player needs to complete objective 1 first:
 
-`/qa edit TheVirus objectives edit 2 conditions add CompleteObjective 1`
+`/qa edit TheVirus objectives edit 2 conditions add CompletedObjective 1`
 
 Done! If we take the Quest now, the second objective is hidden:
 
@@ -129,9 +129,9 @@ First, let's make it, so they can only accept it once every 20 hours:
 
 `/qa edit TheVirus maxAccepts 10`
 
-At last, let's set _takeEnabled_ to _No_:
+At last, let's set _takeEnabled_ to false:
 
-`/qa edit TheVirus takeEnabled No`
+`/qa edit TheVirus takeEnabled false`
 
 This will make it, so the player cannot take the Quest using the **/q take TheVirus** command. Instead, they have to take it by either right-clicking a Quest Giver NPC or a Quest Giver armor stand. More regarding that in the next section:
 
