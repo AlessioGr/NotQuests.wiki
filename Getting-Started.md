@@ -1,5 +1,7 @@
 _Note: This guide was designed with at least version 3 of NotQuests in mind._
 
+**Recommended video tutorial: https://www.youtube.com/watch?v=OC45_H3Tv8Y**
+
 After installing the plugin, get started by making your first Quest. There are 2 types of commands: `/q` for the Quest user commands and `/qa` for the admin commands, which we will use to create the quest!
 
 To create your first quest type: `/qa create <Quest Name>`
