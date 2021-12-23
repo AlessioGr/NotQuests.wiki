@@ -92,11 +92,11 @@ When the user reaches the second objective and has to kill the Zombie Villagers,
 
 Let's make NotQuests spawn some Zombie Villagers for him once he reaches the second objective.
 
-First, we need to create the action which spawns the zombie villagers. Actions can be created outside of Quests and re-used for every quest. Let's make a ConsoleCommand Action which will run a command on the server console:
+First, we need to create the action which spawns the zombie villagers. Actions can be created outside of Quests and re-used for every quest. Let's make a SpawnMob Action:
 
-`/qa actions add Spawn15ZombieVillagers ConsoleCommand spawnmob zombievillager 15 {PLAYER}`
+`/qa actions add Spawn15ZombieVillager SpawnMob ZOMBIE_VILLAGER 15 PlayerLocation`
 
-This action uses the /spawnmob command from the plugin EssentialsX. You need to have EssentialsX installed for it to work. EssentialsX limits the maximum amount of spawnmobs per-command to 15. You can increase it in their config. Of course, you can use any command from any plugin there. The EssentialsX /spawnmob command just does what we need it to do – spawn a mob 😄
+This action spawns 15 zombie villagers at the location wherever the player taking this Quest currently is 😄
 
 Now, let's add the trigger with this action to our Quest:
 
