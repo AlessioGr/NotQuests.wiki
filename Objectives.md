@@ -16,6 +16,7 @@ Objectives are tasks the player has to complete in order to finish the Quest. Th
 * RunCommand
 * Interact (right- or left-click block (or both))
 * Jump
+* Sneak
 * SmeltItems
 * EliteMobs:
   * KillEliteMobs
