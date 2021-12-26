@@ -1,6 +1,6 @@
 ## Adding the API to your project
 
-There's a nice tutorial here: https://jitpack.io/#AlessioGr/NotQuests/-SNAPSHOT
+There's a nice tutorial here: https://jitpack.io/#AlessioGr/NotQuests
 
 **Example:**
 Add this to your build.gradle:
