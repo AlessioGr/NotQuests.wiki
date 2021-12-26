@@ -21,12 +21,18 @@ Replace `VERSION` with the version you want to use. For example `v3.1.0`
 
 If Jitpack doesn't work, simply add the plugin jar manually to your project.
 
+## Paper and Spigot modules
+After installing the API, you will notice that we basically have two almost-identical modules: Paper and Spigot. Please, only use the Paper module. The Spigot module only exists to comply with spigot.org resource guidelines and will be removed once spigot.org is dead and has been replace with Hangar.
+
+I will not provide feature updates for the Spigot module anymore. Please use the paper module.
 
 ## Using the API
 
-First, add NotQuests as `depend:` or `softdepend:` into you plugin.yml.
+First, add `NotQuests` as `depend:` or `softdepend:` into you plugin.yml.
 
-Then, access the instance with `NotQuests.getInstance()` and do whatever you want with it 😄 
+Then, access the instance with `NotQuests.getInstance()` (use the NotQuests of the paper module) and do whatever you want with it 😄 
+
+Make sure to disable your NotQuests integration, if NotQuests.getInstance() is null. Since you are hopefully use the Paper module, it would return null on Spigot servers.
 
 ## Registering your own Objectives
 
