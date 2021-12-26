@@ -26,6 +26,10 @@ After installing the API, you will notice that we basically have two almost-iden
 
 I will not provide feature updates for the Spigot module anymore. Please use the paper module.
 
+Why?
+
+The Spigot API is old and uses a lot of long-abandoned, legacy features. NotQuests however is a modern plugin and uses modern API features, which Spigot does not have and refuses to add.
+
 ## Using the API
 
 First, add `NotQuests` as `depend:` or `softdepend:` into you plugin.yml.
