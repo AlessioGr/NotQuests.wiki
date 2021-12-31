@@ -1,6 +1,8 @@
 > Showcase of conversations with packet magic enabled: https://www.youtube.com/watch?v=iPwcf277K8k (it has improved since I made that video).
 
-Video Tutorial: https://www.youtube.com/watch?v=2xgzLTX8KyQ
+Good, easy-to-understand video tutorial: https://www.youtube.com/watch?v=OC45_H3Tv8Y
+
+Shitty Video Tutorial: https://www.youtube.com/watch?v=2xgzLTX8KyQ
 
 NotQuests has a very extensive and flexible conversation system integrated. With it, you can create and add remarkable conversations to both Citizens NPCs or Armor Stands (or basically anything else via commands).
 
