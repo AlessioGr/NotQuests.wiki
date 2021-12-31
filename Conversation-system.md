@@ -51,7 +51,8 @@ However, it's currently disabled as that system is still in "beta" and not 100% 
 
 ## Coming Soon
 - [ ] Full in-game conversation editor via just commands (no file editing required)
-- [ ] Conditions: Each line will have a condition which will be checked. This will be done in v3.0, when the old Quest requirements are fully converted to conditions which can be re-used everywhere.
-- [ ] Shouting flags. This is a simple flag which can be applied to a conversation line, which will make its font bold.
+- [x] Conditions: Each line will have a condition which will be checked. This will be done in v3.0, when the old Quest requirements are fully converted to conditions which can be re-used everywhere.
+- [x] Shouting flags. This is a simple flag which can be applied to a conversation line, which will make its font bold.
+- [x] End current conversation if you start another, new conversation
 - [ ] End conversation if you move too far away from the NPC
 - [ ] End conversation if you ~~shit~~shift
