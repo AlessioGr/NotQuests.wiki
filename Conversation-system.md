@@ -47,7 +47,7 @@ I know that "Learn it yourself" approach isn't that easy - I'm still preparing a
 
 I have added an amazing, unique system which deletes previous conversations from the chat by catching the chat packets the server sends to the client and “restoring” the old chat. **This makes the player experience a LOT better,** and currently no other conversation plugin offers it.
 
-However, it's currently disabled as that system is still in "beta" and not 100% tested yet (it could crash your server if you are very unlucky). If you want to try it out, head to `plugins/NotQuests/general.yml` and enable both packet options (set them to true). Then, restart your server (/qa reload won't do it) and enjoy!
+If you want to try it out, head to `plugins/NotQuests/general.yml` and enable both packet options (set them to true). Then, restart your server (/qa reload won't do it) and enjoy! In current versions, this is enabled by default.
 
 ## Coming Soon
 - [ ] Full in-game conversation editor via just commands (no file editing required)
