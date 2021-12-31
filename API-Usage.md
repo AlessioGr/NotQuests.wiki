@@ -17,7 +17,7 @@ Add this to your build.gradle:
 	}
 ```
 
-Replace `VERSION` with the version you want to use. For example `v3.2.1`
+Replace `VERSION` with the version you want to use. For example `v3.2.5`
 
 If Jitpack doesn't work, simply add the plugin jar manually to your project.
 
