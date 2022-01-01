@@ -1,28 +1,29 @@
 ## Adding the API to your project
 
-There's a nice tutorial here: https://jitpack.io/#AlessioGr/NotQuests
 
-**Example:**
-Add this to your build.gradle:
+**For Gradle Kotlin DSL (recommended):**
+Add this to your build.gradle.kts:
 
 ```groovy
-	allprojects {
-		repositories {
-			maven { url 'https://jitpack.io' }
-		}
-	}
+	maven {
+        url = "https://maven.pkg.github.com/alessiogr/NotQuests"
+        content{
+            includeGroup("rocks.gravili.notquests")
+        }
+        credentials {
+            username = System.getenv("GITHUB_PACKAGES_USERID") ?: "alessiogr"
+            password = System.getenv("GITHUB_PACKAGES_IMPORT_TOKEN") ?: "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"
+        }
+    }
 
 	dependencies {
-	        implementation 'com.github.AlessioGr:NotQuests:VERSION'
+	    compileOnly 'rocks.gravili.notquests:paper:3.2.5'
 	}
 ```
 
-Replace `VERSION` with the version you want to use. For example `v3.2.5`
-
-If Jitpack doesn't work, simply add the plugin jar manually to your project.
 
 ## Paper and Spigot modules
-After installing the API, you will notice that we basically have two almost-identical modules: Paper and Spigot. Please, only use the Paper module. The Spigot module only exists to comply with spigot.org resource guidelines and will be removed once spigot.org is dead and has been replace with Hangar.
+After installing the API, you will notice that we basically have two almost-identical modules: Paper and Spigot. Please, only use the Paper module. The Spigot module only exists to comply with spigot.org resource guidelines and will be removed once spigot.org is dead and has been replaced with Hangar.
 
 I will not provide feature updates for the Spigot module anymore. Please use the paper module.
 
