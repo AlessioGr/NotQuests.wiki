@@ -23,6 +23,8 @@ dependencies {
     compileOnly 'rocks.gravili.notquests:paper:3.2.5'
 }
 ```
+Note: This API will work with versions 3.2.6+ (if released, if not github actions development builds), NOT with the 3.2.5 spigot release.
+
 Done! Feel free to use your own GitHub user id / token if you have one.
 
 ## Paper and Spigot modules
