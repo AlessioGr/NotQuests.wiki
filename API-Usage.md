@@ -2,9 +2,11 @@
 
 
 **For Gradle Kotlin DSL (recommended):**
+
 Add this to your build.gradle.kts:
 
 ```groovy
+repositories{
 	maven {
         url = "https://maven.pkg.github.com/alessiogr/NotQuests"
         content{
@@ -15,12 +17,13 @@ Add this to your build.gradle.kts:
             password = System.getenv("GITHUB_PACKAGES_IMPORT_TOKEN") ?: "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"
         }
     }
+}
 
-	dependencies {
-	    compileOnly 'rocks.gravili.notquests:paper:3.2.5'
-	}
+dependencies {
+    compileOnly 'rocks.gravili.notquests:paper:3.2.5'
+}
 ```
-
+Done! Feel free to use your own GitHub user id / token if you have one.
 
 ## Paper and Spigot modules
 After installing the API, you will notice that we basically have two almost-identical modules: Paper and Spigot. Please, only use the Paper module. The Spigot module only exists to comply with spigot.org resource guidelines and will be removed once spigot.org is dead and has been replaced with Hangar.
