@@ -25,7 +25,7 @@ dependencies {
 ```
 Note: This API will work with versions 3.2.6+ (if released, if not github actions development builds), NOT with the 3.2.5 spigot release.
 
-Attention: The GitHub Packages token posted above will not work. You will either have to generate your own in your GitHub profile and use it, or just add the notquests jar to your project directly.
+Attention: The GitHub Packages token posted above will not work, because GitHub revokes it every time I post it. You will either have to generate your own in your GitHub profile and use it, or just add the notquests jar to your project directly.
 
 Done! Feel free to use your own GitHub user id / token if you have one.
 
