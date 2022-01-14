@@ -14,4 +14,4 @@ You might want to restore your previous conversations (see step 3 of Harder way 
 3. Move the `plugins/NotQuests/conversations` folder to `plugins/NotQuests/default/conversations`. That way, you will keep all previously created conversations
 4. Move the `plugins/NotQuests/quests.yml` file to `plugins/NotQuests/default/quests.yml`. Then open the quests.yml and remove ALL rewards/requirements (actions/conditions) from the file. If this is too hard for you, just delete the quests.yml and start over again.
 5. Start the server and re-create all actions and conditions. Most of them will be broken with this update and I don't think it's worth trying to restore those. The `plugins/NotQuests/actions.yml` and `plugins/NotQuests/conditions.yml` can be deleted, as only the ones in the `plugins/NotQuests/default` folder will be read.
-6. Check your console when the server starts up and look out for warnings or errors.
+6. Check your console when the server starts up and look out for warnings or errors. If you see some, read them and try to fix them.
