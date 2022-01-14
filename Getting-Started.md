@@ -1,10 +1,10 @@
-_Note: This guide was designed with at least version 3 of NotQuests in mind._
+_Note: This guide was designed with at least version 4 of NotQuests in mind._
 
-**Recommended video tutorial: https://www.youtube.com/watch?v=OC45_H3Tv8Y**
+**Recommended video tutorial (made with v3 of NotQuests. Some commands might have changed. Please read the command suggestions in-game): https://www.youtube.com/watch?v=OC45_H3Tv8Y**
 
 After installing the plugin, get started by making your first Quest. There are 2 types of commands: `/q` for the Quest user commands and `/qa` for the admin commands, which we will use to create the quest!
 
-To create your first quest type: `/qa create <Quest Name>`
+To create your first quest type: `/qa create <Quest Name>`. You can also directly give it a category, by using `/qa create <Quest Name> --category yourcategoryname`. Categories need to be created beforehand using the `/qa categories create` command.
 
 Once all your Quests are created, you have to give the players the following permission: _**notnot.quests.use**_
 Otherwise, they won't be able to take any Quests.
@@ -34,10 +34,9 @@ Next, we want to add a description to the Quest, which will be displayed in mult
 ## Step 2: Requirements
 Without any requirements, every single player will be able to accept your Quest. However, that Quest we're gonna make will be quite tricky! Let's require the player to have at least 10 Quest Points until they can accept the Quest:
 
-`/qa edit TheVirus requirements add QuestPoints 10`
+`/qa edit TheVirus requirements add QuestPoints moreOrEqualThan 10`
 
-Quest Points can be earned by completing Quests, or they can be given out manually. Not adding "--deductQuestPoints" at the end of this command means that the Quest Points won't be deducted from the Player's balance once they accept it.
-
+Quest Points can be earned by completing Quests, or they can be given out manually.
 
 ## Step 3: Objectives
 Let's add our first objective! First, the player has to free up the road from all the shit the infected Zombies made:
@@ -94,7 +93,7 @@ Let's make NotQuests spawn some Zombie Villagers for him once he reaches the sec
 
 First, we need to create the action which spawns the zombie villagers. Actions can be created outside of Quests and re-used for every quest. Let's make a SpawnMob Action:
 
-`/qa actions add Spawn15ZombieVillager SpawnMob ZOMBIE_VILLAGER 15 PlayerLocation`
+`/qa actions add Spawn15ZombieVillager SpawnMob zombie_villager 15 PlayerLocation`
 
 This action spawns 15 zombie villagers at the location wherever the player taking this Quest currently is 😄
 
@@ -107,13 +106,13 @@ This runs the action "Spawn15ZombieVillagers" once we BEGIN O2 (objective 2) in 
 ## Step 5: Rewards
 Your players will murder you if they waste their time on this super hard Quest without receiving any rewards. So let's add some:
 
-+2 Quest Points: `/qa edit TheVirus rewards add GiveQuestPoints 2`
++2 Quest Points: `/qa edit TheVirus rewards add QuestPoints add 2`
 
 2 Swords: `/qa edit TheVirus rewards add GiveItem hand 2 `
 
-For the Swords reward, you have to hold the item in your hand while running that command. Otherwise, you can also run `/qa edit TheVirus rewards add Item WOODEN_SWORD 2`
+For the Swords reward, you have to hold the item in your hand while running that command. Otherwise, you can also run `/qa edit TheVirus rewards add GiveItem wooden_sword 2`
 
-+300 Money (if you have Vault installed): `/qa edit TheVirus rewards add GiveMoney 300`
++300 Money (if you have Vault installed): `/qa edit TheVirus rewards add Money add 300`
 
 Done!
 
@@ -123,9 +122,9 @@ We don't want the player to take this Quest over and over and over and over agai
 
 First, let's make it, so they can only accept it once every 20 hours:
 
-`/qa edit TheVirus acceptCooldown 1200`
+`/qa edit TheVirus acceptCooldown set 20h`
 
-1200 minutes = 20 hours. Now, let's give it a hard limit of 10 Quest completions. After 10 completions, the player cannot accept the Quest anymore, no matter how long they wait:
+20h = 20 hours. Now, let's give it a hard limit of 10 Quest completions. After 10 completions, the player cannot accept the Quest anymore, no matter how long they wait:
 
 `/qa edit TheVirus maxAccepts 10`
 
