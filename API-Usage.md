@@ -20,7 +20,7 @@ repositories{
 }
 
 dependencies {
-    compileOnly 'rocks.gravili.notquests:paper:3.2.5'
+    compileOnly 'rocks.gravili.notquests:paper:4.4.2'
 }
 ```
 Note: This API will work with versions 3.2.6+ (if released, if not github actions development builds), NOT with the 3.2.5 spigot release.
