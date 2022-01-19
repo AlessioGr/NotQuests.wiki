@@ -22,6 +22,10 @@ These are all the Player Placeholders you can use (PlaceholderAPI required):
 
 `%notquests_player_active_quests_amount%`
 
+`notquests_player_tag_TAGNAME%`
+
+`notquests_player_variable_VARIABLENAME%`
+
 ***
 
 If applicable, you will need to replace `QUESTNAME` with the **_name of the quest_** and `OBJECTIVEID` with the **_ID of the objective_** (visible in `/qa edit questname objectives list`).
