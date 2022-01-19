@@ -22,9 +22,9 @@ These are all the Player Placeholders you can use (PlaceholderAPI required):
 
 `%notquests_player_active_quests_amount%`
 
-`notquests_player_tag_TAGNAME%`
+`%notquests_player_tag_TAGNAME%`
 
-`notquests_player_variable_VARIABLENAME%`
+`%notquests_player_variable_VARIABLENAME%`
 
 ***
 
