@@ -13,4 +13,4 @@
 * [Conversation System](https://www.notquests.com/docs/documentation/conversation-system)
 * [FAQ](https://www.notquests.com/docs/documentation/faq)
 * [Updating from v3 or older](https://www.notquests.com/docs/documentation/updating-from-v3-or-older)
-* [API Usage](https://github.com/AlessioGr/NotQuests/wiki/API-Usage)
+* [API Usage](https://www.notquests.com/docs/documentation/api-usage)
