@@ -12,6 +12,5 @@
 ## More
 * [Conversation System](https://www.notquests.com/docs/documentation/conversation-system)
 * [FAQ](https://www.notquests.com/docs/documentation/faq)
-* [Integrations](https://github.com/AlessioGr/NotQuests/wiki/Integrations)
 * [Updating from v3 or older](https://github.com/AlessioGr/NotQuests/wiki/Updating-from-v3-or-older)
 * [API Usage](https://github.com/AlessioGr/NotQuests/wiki/API-Usage)
