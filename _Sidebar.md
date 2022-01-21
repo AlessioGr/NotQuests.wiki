@@ -1,6 +1,6 @@
 ## Getting Started
 * [How to get started](https://www.notquests.com/docs/tutorials/getting-started/)
-* [Permissions](https://github.com/AlessioGr/NotQuests/wiki/Permissions)
+* [Permissions](https://www.notquests.com/docs/documentation/permissions/)
 * [Placeholders](https://github.com/AlessioGr/NotQuests/wiki/Placeholders)
 ## Objectives
 * [Objectives Overview](https://github.com/AlessioGr/NotQuests/wiki/Objectives)
