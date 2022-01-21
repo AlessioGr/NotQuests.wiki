@@ -10,7 +10,7 @@
 ## Triggers
 * [Triggers Overview](https://www.notquests.com/docs/documentation/types/triggers)
 ## More
-* [Conversation System](https://github.com/AlessioGr/NotQuests/wiki/Conversation-system)
+* [Conversation System](https://www.notquests.com/docs/documentation/conversation-system)
 * [FAQ](https://github.com/AlessioGr/NotQuests/wiki/FAQ)
 * [Integrations](https://github.com/AlessioGr/NotQuests/wiki/Integrations)
 * [Updating from v3 or older](https://github.com/AlessioGr/NotQuests/wiki/Updating-from-v3-or-older)
