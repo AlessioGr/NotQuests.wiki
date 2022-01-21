@@ -8,7 +8,7 @@
 ## Requirements/Conditions
 * [Requirements Overview](https://www.notquests.com/docs/documentation/types/conditions)
 ## Triggers
-* [Triggers Overview](https://github.com/AlessioGr/NotQuests/wiki/Triggers)
+* [Triggers Overview](https://www.notquests.com/docs/documentation/types/triggers)
 ## More
 * [Conversation System](https://github.com/AlessioGr/NotQuests/wiki/Conversation-system)
 * [FAQ](https://github.com/AlessioGr/NotQuests/wiki/FAQ)
