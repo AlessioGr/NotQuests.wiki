@@ -3,7 +3,7 @@
 * [Permissions](https://www.notquests.com/docs/documentation/permissions/)
 * [Placeholders](https://www.notquests.com/docs/documentation/placeholders)
 ## Objectives
-* [Objectives Overview](https://github.com/AlessioGr/NotQuests/wiki/Objectives)
+* [All Objectives](https://www.notquests.com/docs/documentation/types/objectives)
 * [TriggerCommand Objective](https://github.com/AlessioGr/NotQuests/wiki/TriggerCommand-Objective)
 ## Requirements/Conditions
 * [Requirements Overview](https://github.com/AlessioGr/NotQuests/wiki/Requirements)
