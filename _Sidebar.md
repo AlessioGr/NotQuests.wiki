@@ -1,7 +1,7 @@
 ## Getting Started
 * [How to get started](https://www.notquests.com/docs/tutorials/getting-started/)
 * [Permissions](https://www.notquests.com/docs/documentation/permissions/)
-* [Placeholders](https://github.com/AlessioGr/NotQuests/wiki/Placeholders)
+* [Placeholders](https://www.notquests.com/docs/documentation/placeholders)
 ## Objectives
 * [Objectives Overview](https://github.com/AlessioGr/NotQuests/wiki/Objectives)
 * [TriggerCommand Objective](https://github.com/AlessioGr/NotQuests/wiki/TriggerCommand-Objective)
